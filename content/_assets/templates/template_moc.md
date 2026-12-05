@@ -4,7 +4,7 @@ aliases:
 tags:
 up:
 stage:
-date: 
-lastmod: 
+date:
+lastmod:
 draft: true
 ---
