@@ -7,7 +7,7 @@ tags:
 up:
 stage:
 date: 2026-12-04 12:20:59
-lastmod: 2026-12-04 12:26:08
+lastmod: 2026-12-05 17:20:35
 draft: true
 ---
 ### 2. 동치류와 Scott's Trick (집합론적 정당화)

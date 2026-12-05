@@ -1,6 +1,6 @@
 ---
 date: 2026-11-21 21:06:40
-lastmod: 2026-11-22 13:25:18
+lastmod: 2026-12-05 17:21:37
 title: Generalized probablistic theory
 aliases:
   - GPT

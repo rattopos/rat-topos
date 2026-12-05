@@ -5,7 +5,7 @@ tags:
 up:
 stage:
 date: 2026-11-26 14:06:39
-lastmod: 2026-11-26 14:45:24
+lastmod: 2026-12-05 17:20:28
 draft: true
 ---
 # 암산
